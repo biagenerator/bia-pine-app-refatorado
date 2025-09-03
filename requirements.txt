@@ -1,0 +1,13 @@
+streamlit
+pandas
+requests
+python-docx
+gspread
+oauth2client
+gspread-dataframe
+openpyxl
+tqdm
+redis
+rq
+requests
+redis

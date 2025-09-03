@@ -1,0 +1,12 @@
+# Ambientes virtuais
+.env
+.venv
+venv/
+
+# Arquivos compilados do Python
+__pycache__/
+*.pyc
+
+# Arquivos temporários gerados
+*.docx
+*.csv
